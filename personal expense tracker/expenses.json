@@ -1,0 +1,14 @@
+[
+    {
+        "title": "food",
+        "category": "food",
+        "amount": 600.0,
+        "date": "07-05-2026 14:28"
+    },
+    {
+        "title": "bus fare",
+        "category": "travel",
+        "amount": 250.0,
+        "date": "07-05-2026 14:30"
+    }
+]
